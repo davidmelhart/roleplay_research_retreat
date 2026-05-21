@@ -1,12 +1,12 @@
 :root {
   /* Base palette */
-  --color-primary: #eef8ff;
-  --color-secondary: #c4e8ce;
-  --color-accent: #b11918;
+  --color-primary: #FBF5DD;
+  --color-secondary: #E8F5BD;
+  --color-accent: #C44545;
 
-  --color-text: #004f1d;
-  --color-muted: #04823a;
-  --color-highlight: #b11918;
+  --color-text: #426226;
+  --color-muted: #A2CB8B;
+  --color-highlight: #C44545;
   --color-accent-dark: #b0611a;
 
   /* Semantic roles */
@@ -22,7 +22,7 @@
   --link-hover: var(--color-accent-dark);
 
   --header-link: var(--color-text);
-  --header-link-hover: var(--color-primary);
+  --header-link-hover: var(--color-text);
 }
 
 * {
