@@ -1,13 +1,13 @@
 :root {
   /* Base palette */
-  --color-primary: #FBF5DD;
-  --color-secondary: #E8F5BD;
-  --color-accent: #C44545;
+  --color-primary: #dbfdf5;
+  --color-secondary: #f6edb9;
+  --color-accent: #cc4d3f;
 
-  --color-text: #426226;
-  --color-muted: #A2CB8B;
-  --color-highlight: #C44545;
-  --color-accent-dark: #b0611a;
+  --color-text: #3c5c55;
+  --color-muted: #f6edb9;
+  --color-highlight: #cc4d3f;
+  --color-accent-dark: #cc4d3f;
 
   /* Semantic roles */
   --bg-main: var(--color-primary);
@@ -16,13 +16,14 @@
   --text-main: var(--color-text);
   --text-strong: var(--color-highlight);
 
-  --border-main: var(--color-muted);
+  --border-main: var(--color-accent-dark);
+  --border-inside: var(--color-muted);
 
   --link: var(--color-accent);
   --link-hover: var(--color-accent-dark);
 
-  --header-link: var(--color-text);
-  --header-link-hover: var(--color-text);
+  --header-link: var(--color-accent-dark);
+  --header-link-hover: var(--color-primary);
 }
 
 * {
@@ -88,14 +89,14 @@ strong {
   border: 5px solid var(--border-main);
   background: var(--bg-main);
   margin: 3px;
-  box-shadow: 0 0 0 3px var(--link);
+  box-shadow: 0 0 0 3px var(--border-inside);
   border-radius: 9px;
   padding-bottom: 40px;
 }
 
 .header {
   padding-bottom: 0;
-  background: url(img/galicia.jpg) no-repeat, var(--bg-main);
+  background: url(img/roman.jpg) no-repeat, var(--bg-main);
   background-size: 100%;
   background-position-y: center;
   border-top-left-radius: 4px;
